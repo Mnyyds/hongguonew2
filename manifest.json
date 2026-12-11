@@ -1,0 +1,54 @@
+{
+ "id": "hongguonew2",
+ "name": "红果短剧（连季）",
+ "version": "1.0.1",
+ "description": "红果短剧连季版：多季拼成一条连续集数，自动下一集可跨季；真人剧/漫剧/AI剧/听书/小说，搜索弹幕，快速起播",
+ "runtime": "js",
+ "api": 1,
+ "adult": false,
+ "hosts": [
+  "hongguoduanju.com",
+  "www.hongguoduanju.com",
+  "api5-normal-sinfonlineb.fqnovel.com",
+  "api5-normal-sinfonlinea.fqnovel.com",
+  "log.snssdk.com",
+  "vas-lf-x.snssdk.com",
+  "*.qznovelvod.com"
+ ],
+ "capabilities": [
+  "search",
+  "suggestions",
+  "recommendations",
+  "danmaku",
+  "devices",
+  "rankings",
+  "seasons",
+  "cover",
+  "metadata",
+  "catalogState"
+ ],
+ "baseUrl": "https://hongguoduanju.com",
+ "continuousFeed": true,
+ "rankings": [
+  {
+   "id": "hongguo-hot",
+   "name": "总热播榜",
+   "description": "红果观看、互动等综合热度；每日更新。"
+  },
+  {
+   "id": "hongguo-real",
+   "name": "真人剧榜",
+   "description": "红果真人剧热播榜；每日更新。"
+  },
+  {
+   "id": "hongguo-comic",
+   "name": "漫剧榜",
+   "description": "红果漫剧热播榜；每日更新。"
+  },
+  {
+   "id": "hongguo-ai",
+   "name": "AI剧榜",
+   "description": "红果 AI 剧热播榜；每日更新。"
+  }
+ ]
+}
