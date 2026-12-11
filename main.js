@@ -2409,7 +2409,7 @@ function tagPage(category, page) {
 
 function chapterOf(seriesId, videoId, index) {
   return {
-    id: host.chapterId(seriesId, videoId), source: host.source, title: "第" + index + "集",
+    id: host.chapterId(seriesId, videoId), source: host.source, title: String(index),
     videoUrl: cencScheme + videoId, currentEpisode: index,
   };
 }
@@ -2649,7 +2649,7 @@ function detail(sourceId) {
       seenVideos.add(videoId);
       const episode = merged.length + 1;
       merged.push(Object.assign({}, chapter, {
-        title: "第" + episode + "集（第" + seasonNumber + "季第" + (chapter.currentEpisode || 0) + "集）",
+        title: String(episode), seasonNumber: seasonNumber, seasonEpisode: chapter.currentEpisode || 0,
         currentEpisode: episode,
       }));
     }
@@ -5041,7 +5041,7 @@ function audioEntry(bookId) {
       return;
     }
     chapters.push({
-      id: host.chapterId(drama.sourceId, itemId), source: host.source, title: mapString(item, "title") || "第" + (index + 1) + "章",
+      id: host.chapterId(drama.sourceId, itemId), source: host.source, title: String(index + 1), chapterName: mapString(item, "title"),
       videoUrl: audioScheme + itemId, currentEpisode: index + 1, mediaType: "audio",
     });
   });
